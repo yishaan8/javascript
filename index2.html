@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java script - DOM Part 2</title>
+</head>
+<body>
+    <ul>
+        <li>One</li>
+        <li>two</li>
+        <li>three</li>
+    </ul>
+    <script>
+        // Append child
+       let title= document.createElement("h1")
+       title.className="pw skills"
+       title.style.fontSize='25px';
+       title.textContent="Namaste ishaan yadav"
+       console.log(title);
+       document.body.appendChild(title);
+       
+       //Remove child
+       let ulu = document.querySelector("ul");
+       console.log(ulu);
+
+       let lists=document.querySelectorAll("li");
+       console.log(lists);
+
+       for(list of lists){
+        ulu.removeChild(list);
+       }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Part 1</title>
+</head>
+<body>
+    <h4>Hello</h4>
+    <h4>Namaste</h4>
+    <h4>HOla</h4>
+    <p id="one">Namaste</p>
+    <ul>
+        <li class="tech">One</li>
+        <li class='tech'>Two</li>
+        <li class="tech">Three</li>
+    </ul>
+    <script>
+       let var1= document.getElementById("one")
+        console.log(var1.innerText);
+
+        let var2=document.getElementsByClassName("tech")
+        var2[2].innerText="Himanshu"
+        console.log(var2)
+
+        let var3=document.getElementsByTagName('h4');
+        console.log(var3);
+        var3[2].innerText="Hello PW Skills"
+        var3[2].style.color="red";
+    
+    </script>
+</body>
+</html>
